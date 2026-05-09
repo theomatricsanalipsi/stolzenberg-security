@@ -66,7 +66,7 @@ export default function Home() {
                       Αριθμός Γ.Ε.ΜΗ.
                     </p>
                     <p className="text-lg font-semibold text-gray-800">
-                      -
+                      193379312000
                     </p>
                   </div>
                 </div>
